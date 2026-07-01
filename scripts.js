@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btnCommentToggle.addEventListener('click', () => {
         const isHidden = commentForm.style.display === 'none';
         commentForm.style.display = isHidden ? 'flex' : 'none';
-        
+
         if (isHidden) {
             txtComentario.focus();
         }
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     commentForm.addEventListener('submit', (e) => {
         e.preventDefault(); // Evita o reload da página
-        
+
         const commentText = txtComentario.value.trim();
         if (!commentText) return;
 
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
         newCommentDiv.classList.add('comentario');
 
         const authorSpan = document.createElement('span');
-        
+
         // Lógica de nomes de autores
         if (commentCount % 4 < 2) {
             authorSpan.textContent = 'Diogo Marinho Silva';

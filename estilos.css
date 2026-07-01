@@ -18,6 +18,7 @@ input[type=text] {
     border-radius: 6px;
     border: 1px solid #cccccc;
 }
+
 button {
     margin-top: 0.25em;
     font-size: 1.2em;
@@ -33,6 +34,7 @@ button {
     justify-content: center;
     margin-top: 3em;
 }
+
 .postagem {
     display: flex;
     flex-direction: column;
@@ -41,8 +43,8 @@ button {
     background-color: #efefef;
 }
 
-.postagem .foto {
-}
+.postagem .foto {}
+
 .postagem .foto img {
     width: 100%;
 }
@@ -52,18 +54,22 @@ button {
     justify-content: space-between;
     align-items: center;
 }
+
 .postagem .barra .icones img {
     width: 24px;
     margin-left: 0.3em;
     cursor: pointer;
 }
+
 .postagem .barra .legenda {
     font-size: 1.15em;
     margin: 0.5em;
 }
+
 .postagem .comentarios {
     border-top: 1px solid #cccccc;
 }
+
 .postagem .comentarios .comentario {
     padding: 1em;
     margin: 1em 0;
@@ -71,9 +77,11 @@ button {
     background-color: #eeeeee;
     box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.05), -4px -4px 15px rgba(0, 0, 0, 0.05);
 }
+
 .postagem .comentarios .comentario span {
     font-weight: 500;
 }
+
 .postagem .comentarios .comentario p {
     padding-top: 0.15em;
 }
@@ -85,5 +93,5 @@ button {
     border-top: 1px solid #cccccc;
     padding: 1em 0;
     /* Deixa este elemento invisivel */
-    /* visibility: hidden; */ 
+    /* visibility: hidden; */
 }
