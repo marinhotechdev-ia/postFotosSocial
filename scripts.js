@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 4. Sistema de Inserção de Comentários
     let commentCount = 0;
-    const players = ['Vinicius Jr', 'Mbappé', 'Haaland', 'Bellingham'];
+    const players = ['Vinicius Jr🇧🇷', 'Mbappé🇫🇷', 'Haaland🇳🇴', 'Bellingham🇬🇧'];
 
     commentForm.addEventListener('submit', (e) => {
         e.preventDefault(); // Evita o reload da página
